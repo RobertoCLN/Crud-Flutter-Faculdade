@@ -1,17 +1,16 @@
-# exemplo_list_crud
+# Flutter Contacts CRUD
 
-A new Flutter project.
+A simple, modern, and fully functional Contact Management CRUD (Create, Read, Update, Delete) application built with Flutter. This project was developed as a laboratory activity to practice state management, UI componentization, and navigation in Flutter.
 
-## Getting Started
+## 🚀 Features
 
-This project is a starting point for a Flutter application.
+- **List Contacts:** Clean and modern interface using Cards and Circle Avatars.
+- **Add Contacts:** Form validation to add new entries (Name, Email, and Phone).
+- **Edit Contacts:** Long-press action on any contact card to dynamically edit its details.
+- **Delete Contacts:** Intuitive swipe-to-delete functionality using the `Dismissible` widget, complete with visual feedback (SnackBar).
+- **Responsive Layout:** Scrollable forms to prevent keyboard overflow errors on smaller screens.
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Framework:** Flutter
+- **Language:** Dart
